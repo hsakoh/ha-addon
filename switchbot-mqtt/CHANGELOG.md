@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v1.1.7 - 2026-11-05
+- Added support for 6 new device types: Curtain 4, Smart Lock Ultra Max, RGBICWW Light Bars, AI Art Frame 2, Robot Vacuum K11+ Pro and Solar Pan/Tilt Cam 2K.
+- Added the `setLightEffect` command to RGBICWW Strip Light, RGBICWW Floor Lamp, RGBICWW Ceiling Light, RGBIC Neon Rope Light, RGBIC Neon Wire Rope Light and Permanent Outdoor Lights.
+- Fixed device type strings: Air Purifier PM2.5 / VOC and Air Purifier Table PM2.5 / VOC (they were swapped), and Plug Mini (EU) (webhook).
+- To apply the `setLightEffect` command or the Air Purifier fix to an already registered device, delete it from the Ingress page and add it again. (No MQTT sensor deletion is required.)
+
 ## v1.1.6 - 2026-10-09
 - Keypad Vision: added the `battery` (status / webhook) and `version` (status) fields. (hsakoh/switchbot-mqtt#121)
 - Lock Lite: added the `deadbolt` command.
