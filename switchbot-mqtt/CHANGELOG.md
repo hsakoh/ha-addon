@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v1.1.8 - 2026-11-27
+- Added support for 5 new device types: Floor Cleaning Robot S30, Hub 4, Outdoor Plug (EU), Plug Mini (IT) and Vision Doorbell.
+- Added the `deleteImage` command to AI Art Frame and AI Art Frame 2.
+- Updated device type strings: AI Art Frame 2 (API and webhook; `AI Art Frame Luma` is also accepted).
+- To apply the `deleteImage` command to an already registered device, delete it from the Ingress page and add it again. (No MQTT sensor deletion is required.)
+
 ## v1.1.7 - 2026-11-05
 - Added support for 6 new device types: Curtain 4, Smart Lock Ultra Max, RGBICWW Light Bars, AI Art Frame 2, Robot Vacuum K11+ Pro and Solar Pan/Tilt Cam 2K.
 - Added the `setLightEffect` command to RGBICWW Strip Light, RGBICWW Floor Lamp, RGBICWW Ceiling Light, RGBIC Neon Rope Light, RGBIC Neon Wire Rope Light and Permanent Outdoor Lights.
