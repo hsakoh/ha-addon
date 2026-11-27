@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## v1.1.9 - 2026-11-27
+- Battery Circulator Fan, Battery Circulator Fan 2 Pro, Circulator Fan and Standing Circulator Fan: added the `setOscillation` and `setVerticalOscillation` commands.
+- Battery Circulator Fan 2 Pro: fixed `setWindSpeed` not changing the fan speed.
+- Smart Lock Ultra Max: `doorState` is now also updated by webhooks. The `unique_id` for the `doorState` sensor will change. Please either delete the MQTT devices and restart the add-on or manually delete the old MQTT binary sensor (`status_doorState_{deviceId}`).
+- Smart Radiator Thermostat: added the `targetTemperature` field (status).
+- Updated device type strings: Smart Lock Ultra Max (webhook).
+- The API key and secret are no longer written to the log when request signing fails.
+- To apply the new commands and the `targetTemperature` field to an already registered device, delete it from the Ingress page and add it again.
+
 ## v1.1.8 - 2026-11-27
 - Added support for 5 new device types: Floor Cleaning Robot S30, Hub 4, Outdoor Plug (EU), Plug Mini (IT) and Vision Doorbell.
 - Added the `deleteImage` command to AI Art Frame and AI Art Frame 2.
