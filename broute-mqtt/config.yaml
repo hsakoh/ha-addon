@@ -1,6 +1,6 @@
 name: "BRoute-Mqtt"
 description: "[For Japan] Integrate low-voltage smart energy meters into Home Assistant's MQTT as devices/sensors via the Wi-SUN dongle and ECHONET Lite protocol."
-version: "1.1.0"
+version: "1.1.1"
 slug: "broute_mqtt"
 url: "https://github.com/hsakoh/broute-mqtt"
 startup: application
@@ -24,6 +24,7 @@ options:
     ForcePANScan: false
     PanDescSavePath: '/data/EPANDESC.json'
     InstantaneousValueInterval: '00:01:10'
+    PanScanTimeout: '00:00:00' # 00:00:00 は自動計算
     PanScanMaxRetryAttempts: 3
     PanScanRetryDelay: '00:01:00'
     PanaConnectTimeout: '00:01:00'
@@ -56,6 +57,7 @@ schema:
     ForcePANScan: bool
     PanDescSavePath: str
     InstantaneousValueInterval: str
+    PanScanTimeout: str?
     PanScanMaxRetryAttempts: int
     PanScanRetryDelay: str
     PanaConnectTimeout: str
