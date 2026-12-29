@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v1.1.11 - 2026-12-29
+- Plug Mini (JP), Plug Mini (IT), Outdoor Plug (EU), Relay Switch 1, Relay Switch 1PM, Strip Light 3 and RGBIC Neon Wire Rope Light: merged the `onlineStatus` field into `online` (status / webhook). The `unique_id` for the `online` sensor will change. Please either delete the MQTT devices and restart the add-on or manually delete the old MQTT binary sensors (`webhook_online_{deviceId}` and `status_onlineStatus_{deviceId}`).
+- Standing Circulator Fan: fixed `power` not being updated by webhooks.
+- Saved fields and commands that are no longer in the device definition are now skipped at startup.
+- Warnings about differences between the saved device config and the device definition now include the steps to fix them.
+
 ## v1.1.10 - 2026-12-29
 - Plug Mini (JP), Relay Switch 1, Relay Switch 1PM and Smart Lock Ultra Max: added the `onlineStatus` field (status).
 - Outdoor Pan/Tilt Cam 3K: added the `online` field (status).
