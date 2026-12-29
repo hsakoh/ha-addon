@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## v1.1.10 - 2026-12-29
+- Plug Mini (JP), Relay Switch 1, Relay Switch 1PM and Smart Lock Ultra Max: added the `onlineStatus` field (status).
+- Outdoor Pan/Tilt Cam 3K: added the `online` field (status).
+- Hub Mini: added Status API support (`onlineStatus`).
+- Updated device type strings: Smart Lock Ultra Max (API; `Smart Lock Ultra Max JP` is also accepted).
+- To apply the new fields to an already registered device, delete it from the Ingress page and add it again. (No MQTT sensor deletion is required.)
+
 ## v1.1.9 - 2026-11-27
 - Battery Circulator Fan, Battery Circulator Fan 2 Pro, Circulator Fan and Standing Circulator Fan: added the `setOscillation` and `setVerticalOscillation` commands.
 - Battery Circulator Fan 2 Pro: fixed `setWindSpeed` not changing the fan speed.
